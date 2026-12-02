@@ -1,6 +1,6 @@
 # AgentCode Apps website
 
-Static site for https://agentcode-apps.web.app (Firebase Hosting). No build step.
+Static site for https://agentcodeapps.com (GitHub Pages; previously agentcode-apps.web.app on Firebase). No build step.
 
 - `public/index.html`: home page with every app
 - `public/learn-kannada/`: Learn Kannada product page (screenshots and icon in `img/`)
