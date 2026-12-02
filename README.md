@@ -5,7 +5,7 @@ Static site for https://agentcodeapps.com (GitHub Pages; previously agentcode-ap
 - `public/index.html`: home page with every app
 - `public/learn-kannada/`: Learn Kannada product page (screenshots and icon in `img/`)
 - `public/assets/`: shared stylesheet (`site.css`) and app icons
-- `public/privacy.html`: privacy policy served at `/privacy` (kept from the previous site)
+- `public/privacy.html`, `privacy_dailypooja.html`, `pattern_remember_privacy_policy.html`, `photo_puzzle_privacy_policy.html`: privacy policies copied unchanged from the old Firebase site, at the same paths (`/privacy`, `/privacy_dailypooja`, ...). Play Console still links the agentcode-apps.web.app copies, so keep the Firebase site up.
 - `public/app-ads.txt`: AdMob app-ads.txt (kept from the previous site)
 
 Preview locally:
